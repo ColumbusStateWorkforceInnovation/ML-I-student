@@ -1,4 +1,4 @@
-# Machine-Learning-I-and-II
+# Machine-Learning-I
 
 ## Lesson Plans
 [Week 1 - Intro to ML Process](Week_1/7820_01_Lesson_Plan.md)
