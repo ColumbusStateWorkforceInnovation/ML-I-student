@@ -6,7 +6,8 @@ Jupyter Notebooks and other code for the Introduction to Artificial Intelligence
 ## Getting Started
 
 1. Create a new folder in your user folder (so that it doesn't get replicated by OneDrive):
-   `C:\Users\jadams100\workspace`
+   from the command line: `mkdir C:\Users\<UserId>\workspace`
+   or from within File Explorer: navigate to C:\Users\<UserId>\ and then create a new folder named `workspace`
 
 3. Open a git bash window.
 
@@ -21,15 +22,15 @@ Jupyter Notebooks and other code for the Introduction to Artificial Intelligence
     `cd \Users\<UserId>\workspace\Machine-Learning-I`
 
 8. run following command in Anaconda3 Prompt CLI:
-	`conda create --name cscc_ML1 --file spec-file.txt`
+    `conda create --name cscc_ai --file spec-file.txt`
 
    Wait for the operation to complete (should only take a few minutes on a 1G network connection and a reasonably fast computer.
 
 9. to activate the newly created environment, run the following in the Anaconda3 Prompt CLI:
-	`conda activate cscc_ML1`
+    `conda activate cscc_ML1`
 
 10. Now, run Jupyter Lab to begin working! (run `jupyter lab` from the CLI)
-	NOTE: You may need to copy the http://localhost... line from the CLI to Firefox (recommended) or Chrome in order to access the Jupyter Lab server on your computer.
+    NOTE: You may need to copy the http://localhost... line from the CLI to Firefox (recommended) or Chrome in order to access the Jupyter Lab server on your computer.
 
 
 ## Lesson Plans
