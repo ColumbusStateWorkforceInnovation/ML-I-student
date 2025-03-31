@@ -22,12 +22,14 @@ Jupyter Notebooks and other code for the Introduction to Artificial Intelligence
     `cd \Users\<UserId>\workspace\Machine-Learning-I`
 
 8. run following command in Anaconda3 Prompt CLI:
-    `conda create --name cscc_ai --file spec-file.txt`
+	`conda env create -f environment.yml` - This command will create the `cscc_ai` environment in Windows 10 which can then be activated as shown in step 9, below.
 
-   Wait for the operation to complete (should only take a few minutes on a 1G network connection and a reasonably fast computer.
+    `conda create --name cscc_ai --file spec-file.txt` - The `spec-file.txt` is different from the `environment.yml` file in that it is intended to allow someone to rebuild an entire Python environment with Anaconda on a similarly configured Windows 10 system. It may not work well in other OS combinations, which is why it is recommended to use the `environment.yml` approach first.   
+
+   Wait for the operation to complete (should only take a few minutes on a 1G network connection and a reasonably fast computer).
 
 9. to activate the newly created environment, run the following in the Anaconda3 Prompt CLI:
-    `conda activate cscc_ML1`
+    `conda activate cscc_ai`
 
 10. Now, run Jupyter Lab to begin working! (run `jupyter lab` from the CLI)
     NOTE: You may need to copy the http://localhost... line from the CLI to Firefox (recommended) or Chrome in order to access the Jupyter Lab server on your computer.
