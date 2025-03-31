@@ -331,4 +331,4 @@ dependencies:
       - termcolor==2.5.0
       - werkzeug==3.0.6
       - wrapt==1.16.0
-prefix: C:\Users\jerem\anaconda3\envs\cscc_ai
+prefix: C:\Users\$USER\anaconda3\envs\cscc_ai
