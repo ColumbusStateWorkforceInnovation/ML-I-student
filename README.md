@@ -12,14 +12,14 @@ Jupyter Notebooks and other code for the Introduction to Artificial Intelligence
 3. Open a git bash window.
 
 4. At the command prompt, enter the command:
-   `git clone https://github.com/ColumbusStateWorkforceInnovation/Machine-Learning-I.git`
+   `git clone https://github.com/ColumbusStateWorkforceInnovation/ML-I-student.git`
 
-5. A new folder, "Machine-Learning-I" will be created within the workspace/ folder created in step (1).
+5. A new folder, **ML-I-student**, will be created within the workspace/ folder created in step (1).
 
 6. From the Windows Start menu, open an Anaconda3 Prompt CLI in Administrator mode (right-click on 'Anaconda3 Prompt' application icon > More > Run as administrator).
 
 7. Run following command in the Anaconda3 Prompt CLI, where you should replace your CSCC Single-Signon User ID in the below command in the place of <UserId>:
-    `cd \Users\<UserId>\workspace\Machine-Learning-I`
+    `cd \Users\<UserId>\workspace\ML-I-student`
 
 8. run following command in Anaconda3 Prompt CLI:
 	`conda env create -f environment.yml` - This command will create the `cscc_ai` environment in Windows 10 which can then be activated as shown in step 9, below.
